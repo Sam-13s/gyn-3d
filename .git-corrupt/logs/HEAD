@@ -1,0 +1,13 @@
+0000000000000000000000000000000000000000 df8b3224f7979322763673322196764e05939436 Samir <stembhurnikar9165@gmail.com> 1795454168 +0530	commit (initial): changes
+df8b3224f7979322763673322196764e05939436 f35e690b0e7fd64932e895943ff48b05806763a6 Samir <stembhurnikar9165@gmail.com> 1795543826 +0530	commit: changes
+f35e690b0e7fd64932e895943ff48b05806763a6 0a66cbb4c1f4d282825b9a17165eb737f7098fa1 Samir <stembhurnikar9165@gmail.com> 1795575717 +0530	commit: Add Render build script
+0a66cbb4c1f4d282825b9a17165eb737f7098fa1 97f4350ffc874a50e3b8d6e80c740e1e1ab10c5d Samir <stembhurnikar9165@gmail.com> 1795576302 +0530	commit: Add Gunicorn and production dependencies
+97f4350ffc874a50e3b8d6e80c740e1e1ab10c5d fb96c7cd8d2126f7839bccf63aaa8ee0cb1a14d0 Samir <stembhurnikar9165@gmail.com> 1795576358 +0530	commit: new
+fb96c7cd8d2126f7839bccf63aaa8ee0cb1a14d0 0d0287363220d9fc517e390b10a45882969c6ac1 Samir <stembhurnikar9165@gmail.com> 1795618111 +0530	commit: update
+0d0287363220d9fc517e390b10a45882969c6ac1 94685d0c524620d0409a6b6d7e37f2f087fae1e3 Samir <stembhurnikar9165@gmail.com> 1795620157 +0530	commit: Fix production backend API URL
+94685d0c524620d0409a6b6d7e37f2f087fae1e3 94685d0c524620d0409a6b6d7e37f2f087fae1e3 Samir <stembhurnikar9165@gmail.com> 1795620295 +0530	reset: moving to HEAD
+94685d0c524620d0409a6b6d7e37f2f087fae1e3 1e6aa96447c44ddf623f5372562221f8d3b24714 Samir <stembhurnikar9165@gmail.com> 1795620785 +0530	rebase (continue): update
+1e6aa96447c44ddf623f5372562221f8d3b24714 4183182a4bfd83aea54b63f4a5ad81bed72b8c93 Samir <stembhurnikar9165@gmail.com> 1795620811 +0530	rebase (pick): Fix production backend API URL
+4183182a4bfd83aea54b63f4a5ad81bed72b8c93 4183182a4bfd83aea54b63f4a5ad81bed72b8c93 Samir <stembhurnikar9165@gmail.com> 1795621472 +0530	reset: moving to HEAD
+4183182a4bfd83aea54b63f4a5ad81bed72b8c93 0000000000000000000000000000000000000000 Samir <stembhurnikar9165@gmail.com> 1795953422 +0530	Branch: renamed refs/heads/main to refs/heads/main
+4183182a4bfd83aea54b63f4a5ad81bed72b8c93 4183182a4bfd83aea54b63f4a5ad81bed72b8c93 Samir <stembhurnikar9165@gmail.com> 1795953422 +0530	Branch: renamed refs/heads/main to refs/heads/main
